@@ -695,6 +695,12 @@
       "description": "Sandbox your local AI agents so they can read/write only what they need."
     },
     {
+      "repo": "eval-exec/neomacs",
+      "url": "https://github.com/eval-exec/neomacs",
+      "category": "EMACS",
+      "description": "An Emacs fork with a Rust core and GPU-rendered display engine."
+    },
+    {
       "repo": "exa-labs/exa-mcp-server",
       "url": "https://github.com/exa-labs/exa-mcp-server",
       "category": "AI-ENG",
@@ -2105,6 +2111,12 @@
       "description": "Comment/uncomment lines efficiently. Like Nerd Commenter in Vim."
     },
     {
+      "repo": "Renhuai123/ziwei-doushu",
+      "url": "https://github.com/Renhuai123/ziwei-doushu",
+      "category": null,
+      "description": "A Zi Wei Dou Shu chart calculation engine with a traditional-text knowledge base."
+    },
+    {
       "repo": "renzmann/treesit-auto",
       "url": "https://github.com/renzmann/treesit-auto",
       "category": "EMACS",
@@ -2553,6 +2565,12 @@
       "url": "https://github.com/vercel-labs/agent-browser",
       "category": "DEV",
       "description": "Browser automation CLI for AI agents."
+    },
+    {
+      "repo": "vercel-labs/json-render",
+      "url": "https://github.com/vercel-labs/json-render",
+      "category": "FRONTEND",
+      "description": "A framework for rendering AI-generated JSON interfaces from predefined component catalogs."
     },
     {
       "repo": "vercel-labs/skills",

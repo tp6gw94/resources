@@ -7,9 +7,9 @@ A categorized collection of my starred GitHub projects, with short English descr
 - [AI Coding & Skills](#ai-coding--skills) (58)
 - [AI Apps & Automation](#ai-apps--automation) (18)
 - [LLM & AI Engineering](#llm--ai-engineering) (39)
-- [Frontend & UI](#frontend--ui) (34)
+- [Frontend & UI](#frontend--ui) (35)
 - [Dev Tools & Testing](#dev-tools--testing) (17)
-- [Emacs](#emacs) (46)
+- [Emacs](#emacs) (47)
 - [Neovim & Vim](#neovim--vim) (75)
 - [Editors & LSP](#editors--lsp) (15)
 - [CLI & Terminal](#cli--terminal) (22)
@@ -18,6 +18,8 @@ A categorized collection of my starred GitHub projects, with short English descr
 - [Infra & Self-hosting](#infra--self-hosting) (7)
 - [CS & Learning](#cs--learning) (52)
 - [Design & Media](#design--media) (14)
+
+1 public project [awaits classification review](#awaiting-classification).
 
 ## About this collection
 
@@ -182,6 +184,7 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 - [tarwin/tinyjsapp](https://github.com/tarwin/tinyjsapp) — Build native apps in JS. Backend, frontend. ~5Mb.
 - [thesysdev/openui](https://github.com/thesysdev/openui) — A framework for turning model-generated output into interactive user interfaces.
 - [tldraw/tldraw](https://github.com/tldraw/tldraw) — Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.
+- [vercel-labs/json-render](https://github.com/vercel-labs/json-render) — A framework for rendering AI-generated JSON interfaces from predefined component catalogs.
 - [vueuse/vueuse](https://github.com/vueuse/vueuse) — Collection of essential Vue Composition Utilities for Vue 3.
 - [W4G1/multithreading](https://github.com/W4G1/multithreading) — The missing standard library for multithreading in JavaScript (Works in the browser, Node.js, Deno, Bun).
 - [web-infra-dev/rspack](https://github.com/web-infra-dev/rspack) — Fast Rust-based bundler for the web with a modernized webpack API 🦀.
@@ -224,6 +227,7 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 - [emacs-lsp/lsp-mode](https://github.com/emacs-lsp/lsp-mode) — Emacs client/library for the Language Server Protocol.
 - [emacs-lsp/lsp-ui](https://github.com/emacs-lsp/lsp-ui) — UI integrations for lsp-mode.
 - [emacs-tw/awesome-emacs](https://github.com/emacs-tw/awesome-emacs) — A community driven list of useful Emacs packages, libraries and other items.
+- [eval-exec/neomacs](https://github.com/eval-exec/neomacs) — An Emacs fork with a Rust core and GPU-rendered display engine.
 - [Fanael/rainbow-delimiters](https://github.com/Fanael/rainbow-delimiters) — Emacs rainbow delimiters mode.
 - [flycheck/flycheck](https://github.com/flycheck/flycheck) — On the fly syntax checking for GNU Emacs.
 - [james-stoup/emacs-org-mode-tutorial](https://github.com/james-stoup/emacs-org-mode-tutorial) — A primer for users trying to make sense of Org Mode.
@@ -532,3 +536,9 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 ## Updating
 
 The catalog data lives in `data/resources.json`. After editing it, run `python3 scripts/build_readme.py` to regenerate this README. The script runs locally and does not require GitHub credentials.
+
+### Awaiting classification
+
+These public projects have no primary category yet (`category: null` in the catalog data).
+
+- [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) — A Zi Wei Dou Shu chart calculation engine with a traditional-text knowledge base.
