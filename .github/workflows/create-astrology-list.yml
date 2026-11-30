@@ -23,43 +23,43 @@ jobs:
           set +x
           python3 - <<'PYTHON'
           import json
-          
+
           import os
-          
+
           import sys
-          
+
           import time
-          
+
           import urllib.error
-          
+
           import urllib.request
-          
+
           PLAN = []
           NEW_LIST = {"name": "Astrology", "description": "Astrology charting engines and related reference resources.", "isPrivate": True}
           REVIEWED_REPO = {"repo": "Renhuai123/ziwei-doushu", "repo_id": "R_kgDOSRZo4g"}
-          
+
           EXPECTED_TAXONOMY = {'AI Coding & Skills', 'Dev Tools & Testing', '✨ Inspiration', 'Emacs', 'LLM & AI Engineering', 'AI Apps & Automation', 'Desktop & OS', 'Frontend & UI', 'Infra & Self-hosting', 'Notes & Publishing', 'Design & Media', 'CLI & Terminal', 'Neovim & Vim', 'Editors & LSP', 'CS & Learning'}
-          
+
           EXPECTED_LOGIN = "tp6gw94"
-          
+
           class Failure(Exception):
               pass
-          
+
           def check(label, condition):
               print(label + ": " + ("PASS" if condition else "FAIL"), flush=True)
               if not condition:
                   raise Failure("CHECK_FAILED")
-          
+
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self, req, fp, code, msg, headers, newurl):
                   return None
-          
+
           class Client:
               def __init__(self, secret):
                   self.secret = secret
                   self.last_request = 0.0
                   self.opener = urllib.request.build_opener(NoRedirect)
-          
+
               def request(self, path, data=None, credential=None):
                   if path not in ("/user", "/graphql"):
                       raise Failure("ENDPOINT_NOT_ALLOWED")
@@ -86,7 +86,7 @@ jobs:
                       return error.code, {}
                   except Exception:
                       raise Failure("TRANSPORT_OR_RESPONSE_ERROR") from None
-          
+
               def graphql(self, query, variables=None):
                   status, body = self.request("/graphql", {"query": query, "variables": variables or {}})
                   if status != 200:
@@ -96,7 +96,7 @@ jobs:
                       forbidden = any(isinstance(error, dict) and error.get("type") == "FORBIDDEN" for error in errors)
                       raise Failure("FORBIDDEN" if forbidden else "GRAPHQL_ERROR")
                   return body["data"]
-          
+
           def catalog(client):
               query = "query($after:String){viewer{login lists(first:100,after:$after){totalCount pageInfo{hasNextPage endCursor} nodes{id name slug description isPrivate}}}}"
               result = {}
@@ -126,7 +126,7 @@ jobs:
                   if not target or target["name"] != entry["target_name"] or target["slug"] != entry["target_slug"]:
                       raise Failure("REVIEWED_TARGET_CHANGED")
               return result
-          
+
           def snapshot(client):
               entries = catalog(client)
               members = {}
@@ -156,7 +156,7 @@ jobs:
               if catalog(client) != entries:
                   raise Failure("CATALOG_CHANGED_DURING_SNAPSHOT")
               return {"catalog": entries, "members": members}
-          
+
           def public_star_ids(client):
               query = "query($after:String){viewer{login starredRepositories(first:100,after:$after){totalCount pageInfo{hasNextPage endCursor} nodes{id isPrivate}}}}"
               all_ids = set()
@@ -183,16 +183,16 @@ jobs:
               if len(all_ids) != connection["totalCount"]:
                   raise Failure("STARS_COUNT_CHANGED_DURING_PAGINATION")
               return public
-          
+
           def memberships(state, repo_id):
               return {key for key, ids in state["members"].items() if repo_id in ids}
-          
+
           def assert_repo(client, entry):
               data = client.graphql("query($id:ID!){viewer{login} node(id:$id){... on Repository{id nameWithOwner isPrivate viewerHasStarred}}}", {"id": entry["repo_id"]})
               repo = data["node"]
               if data["viewer"]["login"] != EXPECTED_LOGIN or not repo or repo["id"] != entry["repo_id"] or repo["nameWithOwner"] != entry["repo"] or repo["isPrivate"] or not repo["viewerHasStarred"]:
                   raise Failure("REVIEWED_REPOSITORY_NO_LONGER_PUBLIC_STAR")
-          
+
           def main():
               check("Manual workflow and repository guard", os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and os.environ.get("GITHUB_REPOSITORY") == "tp6gw94/resources" and os.environ.get("GITHUB_REF") == "refs/heads/main")
               secret = os.environ.get("GH_LISTS_TOKEN", "")
@@ -203,7 +203,7 @@ jobs:
               status, profile = client.request("/user")
               check("Token authenticates expected account", status == 200 and profile.get("login") == EXPECTED_LOGIN)
               create_reviewed_list(client)
-          
+
           def create_reviewed_list(client):
               public = public_star_ids(client)
               initial = snapshot(client)
@@ -235,8 +235,8 @@ jobs:
               check("Created private list and all previous state verified", desired)
               check("All public Stars preserved", public_star_ids(client) == public)
               check("Creation response validated", failure is None and isinstance(response,dict) and response.get("viewer",{}).get("login") == EXPECTED_LOGIN and response.get("list") == created[0])
-          
-          
+
+
           if __name__ == "__main__":
               try:
                   main()
@@ -246,7 +246,7 @@ jobs:
               except Exception:
                   print("Stopped on unexpected response; read back before any future action. No retry or rollback.", flush=True)
                   sys.exit(1)
-          
-          
-          
+
+
+
           PYTHON
