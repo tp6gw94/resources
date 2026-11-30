@@ -208,12 +208,12 @@ jobs:
               public = public_star_ids(client)
               initial = snapshot(client)
               assert_repo(client, REVIEWED_REPO)
-              check("Reviewed repository is an unclassified public Star", REVIEWED_REPO["repo_id"] in public and not memberships(initial, REVIEWED_REPO["repo_id"]))
               existing = [v for v in initial["catalog"].values() if v["name"] == NEW_LIST["name"] or v["slug"] == "astrology"]
               if existing:
                   check("Existing list matches reviewed settings", len(existing) == 1 and all(existing[0][k] == v for k, v in NEW_LIST.items()) and existing[0]["slug"] == "astrology")
                   print("LIST_CHECKPOINT " + json.dumps({"status":"no_op_existing_list", **existing[0]}, sort_keys=True), flush=True)
                   return
+              check("Reviewed repository is an unclassified public Star", REVIEWED_REPO["repo_id"] in public and not memberships(initial, REVIEWED_REPO["repo_id"]))
               latest = snapshot(client)
               assert_repo(client, REVIEWED_REPO)
               check("Immediate complete prewrite snapshot unchanged", latest == initial and public_star_ids(client) == public)

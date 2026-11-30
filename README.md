@@ -18,8 +18,7 @@ A categorized collection of my starred GitHub projects, with short English descr
 - [Infra & Self-hosting](#infra--self-hosting) (7)
 - [CS & Learning](#cs--learning) (52)
 - [Design & Media](#design--media) (14)
-
-1 public project [awaits classification review](#awaiting-classification).
+- [Astrology](#astrology) (1)
 
 ## About this collection
 
@@ -531,14 +530,12 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 - [sparanoid/chinese-copywriting-guidelines](https://github.com/sparanoid/chinese-copywriting-guidelines) — Guidelines for Chinese typography, punctuation, and mixed-language writing.
 - [subframe7536/maple-font](https://github.com/subframe7536/maple-font) — A customizable monospace font with ligatures and Nerd Font icons.
 
+## Astrology
+
+- [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) — A Zi Wei Dou Shu chart calculation engine with a traditional-text knowledge base.
+
 <!-- END RESOURCES -->
 
 ## Updating
 
 The catalog data lives in `data/resources.json`. After editing it, run `python3 scripts/build_readme.py` to regenerate this README. The script runs locally and does not require GitHub credentials.
-
-### Awaiting classification
-
-These public projects have no primary category yet (`category: null` in the catalog data).
-
-- [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) — A Zi Wei Dou Shu chart calculation engine with a traditional-text knowledge base.

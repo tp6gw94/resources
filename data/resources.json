@@ -55,6 +55,10 @@
     {
       "id": "DESIGN",
       "name": "Design & Media"
+    },
+    {
+      "id": "ASTROLOGY",
+      "name": "Astrology"
     }
   ],
   "resources": [
@@ -2113,7 +2117,7 @@
     {
       "repo": "Renhuai123/ziwei-doushu",
       "url": "https://github.com/Renhuai123/ziwei-doushu",
-      "category": null,
+      "category": "ASTROLOGY",
       "description": "A Zi Wei Dou Shu chart calculation engine with a traditional-text knowledge base."
     },
     {
