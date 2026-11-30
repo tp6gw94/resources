@@ -29,8 +29,8 @@ jobs:
           import urllib.error
           import urllib.request
           
-          PLAN = [{'repo': 'eval-exec/neomacs', 'repo_id': 'R_kgDORHeFSQ', 'target_id': 'UL_kwDOBD60-s4AeNQD', 'target_name': 'Emacs', 'target_slug': 'emacs'}, {'repo': 'vercel-labs/json-render', 'repo_id': 'R_kgDOQ52_2Q', 'target_id': 'UL_kwDOBD60-s4AgDU_', 'target_name': 'Frontend & UI', 'target_slug': 'frontend-ui'}]
-          EXPECTED_TAXONOMY = {'AI Coding & Skills', 'Dev Tools & Testing', '✨ Inspiration', 'Emacs', 'LLM & AI Engineering', 'AI Apps & Automation', 'Desktop & OS', 'Frontend & UI', 'Infra & Self-hosting', 'Notes & Publishing', 'Design & Media', 'CLI & Terminal', 'Neovim & Vim', 'Editors & LSP', 'CS & Learning'}
+          PLAN = [{'repo': 'Renhuai123/ziwei-doushu', 'repo_id': 'R_kgDOSRZo4g', 'target_id': 'UL_kwDOBD60-s4Akzd3', 'target_name': 'Astrology', 'target_slug': 'astrology'}]
+          EXPECTED_TAXONOMY = {'CS & Learning', 'Infra & Self-hosting', 'Dev Tools & Testing', 'Astrology', 'LLM & AI Engineering', 'Design & Media', 'Frontend & UI', 'Neovim & Vim', 'AI Apps & Automation', '✨ Inspiration', 'AI Coding & Skills', 'Emacs', 'Editors & LSP', 'Notes & Publishing', 'Desktop & OS', 'CLI & Terminal'}
           EXPECTED_LOGIN = "tp6gw94"
           MUTATION = "mutation($input:UpdateUserListsForItemInput!){updateUserListsForItem(input:$input){user{login} item{... on Repository{id}} lists{id}}}"
           
