@@ -387,6 +387,7 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) — An open-source workspace for notes, projects, and team knowledge.
 - [apprenticeharper/DeDRM_tools](https://github.com/apprenticeharper/DeDRM_tools) — DeDRM tools for ebooks.
 - [blinkospace/blinko](https://github.com/blinkospace/blinko) — An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
+- [brandonadavis/kobo-book-downloader](https://github.com/brandonadavis/kobo-book-downloader) — A tool to download and remove DRM from your purchased Kobo.com ebooks and audiobooks.
 - [charmbracelet/glow](https://github.com/charmbracelet/glow) — Render markdown on the CLI, with pizzazz! 💅🏻.
 - [drunkdream/weread-exporter](https://github.com/drunkdream/weread-exporter) — Tools for exporting WeRead books to common ebook formats.
 - [fharper/awesome-supernote](https://github.com/fharper/awesome-supernote) — A curated list of projects, templates or anything interesting related to the Supernote tablet.
@@ -407,7 +408,6 @@ The collection is reviewed weekly alongside [my GitHub Stars](https://github.com
 - [readwiseio/apple-notes-readwise](https://github.com/readwiseio/apple-notes-readwise) — Export Readwise highlights to Apple Notes.
 - [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) — The malleable knowledge base for you and your team. Powered by Markdown and Lua.
 - [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) — A privacy-focused, self-hosted knowledge management workspace.
-- [subdavis/kobo-book-downloader](https://github.com/subdavis/kobo-book-downloader) — A tool to download and remove DRM from your purchased Kobo.com ebooks and audiobooks.
 - [TnS-hun/kobo-book-downloader](https://github.com/TnS-hun/kobo-book-downloader) — A tool to download your purchased Kobo books and remove the DRM from them.
 - [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) — Build your personal knowledge base with Trilium Notes.
 - [usememos/memos](https://github.com/usememos/memos) — A timeline for your thoughts. Just type. It stays yours.

@@ -351,6 +351,12 @@
       "description": "An open book on quantitative analysis and system design for LLM training and inference."
     },
     {
+      "repo": "brandonadavis/kobo-book-downloader",
+      "url": "https://github.com/brandonadavis/kobo-book-downloader",
+      "category": "NOTES",
+      "description": "A tool to download and remove DRM from your purchased Kobo.com ebooks and audiobooks."
+    },
+    {
       "repo": "browseros-ai/BrowserOS",
       "url": "https://github.com/browseros-ai/BrowserOS",
       "category": "AI-APPS",
@@ -2353,12 +2359,6 @@
       "url": "https://github.com/strands-agents/shell",
       "category": "AI-ENG",
       "description": "Give your agent a shell without giving it the keys to your machine."
-    },
-    {
-      "repo": "subdavis/kobo-book-downloader",
-      "url": "https://github.com/subdavis/kobo-book-downloader",
-      "category": "NOTES",
-      "description": "A tool to download and remove DRM from your purchased Kobo.com ebooks and audiobooks."
     },
     {
       "repo": "subframe7536/maple-font",
